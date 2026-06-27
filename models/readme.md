@@ -155,6 +155,6 @@ OpenWeather API
 
 **Amaan Abbasi**
 
-LinkedIn: https://linkedin.com/in/YOUR-LINKEDIN
+LinkedIn: https://linkedin.com/in/amaan-abbasi-b84b19236
 
-GitHub: https://github.com/YOUR-GITHUB
+GitHub: https://github.com/amaannasir1728
